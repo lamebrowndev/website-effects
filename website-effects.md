@@ -1,6 +1,6 @@
 # 10 website effects AI won't add unless you ask
 
-Paste one prompt into your AI coding agent. Replace anything in [brackets] first. Made by: Salman | Design Engineer
+Paste one prompt into your AI coding agent. Replace anything in [brackets] first.
 
 ## 1. Paper burn
 
